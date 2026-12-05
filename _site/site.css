@@ -1,0 +1,205 @@
+/* ===== Socle commun — Piano en vidéo ===== */
+/* Thèmes : chaque sélecteur sert aussi d'aperçu (.apercu-x) dans le panneau. */
+html[data-theme="clair"],.apercu-clair{--fond:#fbf5ea;--fond-carte:#fffaf2;--texte:#2a1d12;--accent1:#8a3a16;--accent2:#3f5e47;--bordure:#c9b79c}
+html[data-theme="sombre"],.apercu-sombre{--fond:#211814;--fond-carte:#2e221c;--texte:#f3e7da;--accent1:#eba46c;--accent2:#9cc7a4;--bordure:#5a4436}
+html[data-theme="lavande"],.apercu-lavande{--fond:#f3eefb;--fond-carte:#fbf8ff;--texte:#2b2140;--accent1:#6b3fa0;--accent2:#3e5a80;--bordure:#c7b6e2}
+html[data-theme="nuit"],.apercu-nuit{--fond:#0f1428;--fond-carte:#182040;--texte:#e6ecff;--accent1:#8fb0ff;--accent2:#8fd8c8;--bordure:#34406a}
+html[data-theme="menthe"],.apercu-menthe{--fond:#eef8f3;--fond-carte:#f8fffb;--texte:#14332a;--accent1:#11654d;--accent2:#2a5e70;--bordure:#a9d6c2}
+html[data-theme="foret"],.apercu-foret{--fond:#111d16;--fond-carte:#1a2a20;--texte:#e3f1e3;--accent1:#a8d98a;--accent2:#e2c27a;--bordure:#345a40}
+html[data-theme="coucher"],.apercu-coucher{--fond:#fff0e6;--fond-carte:#fff8f2;--texte:#3a1a14;--accent1:#a63a17;--accent2:#8a3060;--bordure:#f0c0a0}
+html[data-theme="braise"],.apercu-braise{--fond:#1c0c0a;--fond-carte:#2a1410;--texte:#fbe6dc;--accent1:#ff8a5c;--accent2:#ffc24a;--bordure:#5a2a20}
+html[data-theme="lagon"],.apercu-lagon{--fond:#eaf6fb;--fond-carte:#f6fcff;--texte:#0f2c3a;--accent1:#0a5c78;--accent2:#2e6b55;--bordure:#a8d4e6}
+html[data-theme="abysses"],.apercu-abysses{--fond:#04161c;--fond-carte:#0a2530;--texte:#dff4f8;--accent1:#5ee0d8;--accent2:#8ab8ff;--bordure:#1c4a58}
+html[data-theme="journal"],.apercu-journal{--fond:#f0efea;--fond-carte:#fafaf7;--texte:#1e1e1e;--accent1:#8a1c1c;--accent2:#3c3c3c;--bordure:#bdbab0}
+html[data-theme="ardoise"],.apercu-ardoise{--fond:#232830;--fond-carte:#2e3540;--texte:#e6eaf0;--accent1:#9cc4e8;--accent2:#c8d890;--bordure:#4a5464}
+html[data-theme="barbe"],.apercu-barbe{--fond:#fff0f7;--fond-carte:#fff8fb;--texte:#3a1430;--accent1:#9a1e66;--accent2:#5a3cb0;--bordure:#f0b8d8}
+html[data-theme="neon"],.apercu-neon{--fond:#160a26;--fond-carte:#22123a;--texte:#f2e8ff;--accent1:#3ee8e0;--accent2:#ff6ec8;--bordure:#4a2a78}
+html[data-theme="sable"],.apercu-sable{--fond:#f5ecd8;--fond-carte:#fbf5e8;--texte:#33281a;--accent1:#6e4b0c;--accent2:#5a4a20;--bordure:#d8c49a}
+html[data-theme="chocolat"],.apercu-chocolat{--fond:#2a1a12;--fond-carte:#38241a;--texte:#f3e4d4;--accent1:#e8a86a;--accent2:#b8d898;--bordure:#6a4430}
+html[data-theme="citron"],.apercu-citron{--fond:#fffbdc;--fond-carte:#fffdf0;--texte:#2e2a0a;--accent1:#5e5000;--accent2:#3c6a1e;--bordure:#e8dc80}
+html[data-theme="terminal"],.apercu-terminal{--fond:#050a05;--fond-carte:#0c160c;--texte:#b8ffb8;--accent1:#3aff6a;--accent2:#8aff3a;--bordure:#1e5a24}
+html[data-theme="givre"],.apercu-givre{--fond:#eef4fc;--fond-carte:#f8fbff;--texte:#142238;--accent1:#1c52a0;--accent2:#4a5a8a;--bordure:#b8cce6}
+html[data-theme="aurore"],.apercu-aurore{--fond:#0c1426;--fond-carte:#142038;--texte:#e6f0ff;--accent1:#6ee8b0;--accent2:#c09aff;--bordure:#2c3c60}
+html[data-theme="cerise"],.apercu-cerise{--fond:#fdeef0;--fond-carte:#fff7f8;--texte:#3a0e18;--accent1:#a3132c;--accent2:#6a2050;--bordure:#f0b8c4}
+html[data-theme="vin"],.apercu-vin{--fond:#200810;--fond-carte:#301018;--texte:#fbe4ea;--accent1:#ff8fb0;--accent2:#e8c06a;--bordure:#5a2030}
+html[data-theme="minuit"],.apercu-minuit{--fond:#0a0a08;--fond-carte:#16140e;--texte:#f2ead2;--accent1:#e8c060;--accent2:#d8b050;--bordure:#4a4024}
+
+:root{--police:"Segoe Script","Brush Script MT",cursive;--titre:Georgia,"Times New Roman",serif;--or:#d99a2b;--rayon:10px}
+html{background:var(--fond);color:var(--texte)}
+html body{margin:0;background:var(--fond) !important;color:var(--texte) !important;font-family:var(--police);font-size:17px;line-height:1.55;
+  background-image:radial-gradient(circle at 12% 8%,color-mix(in srgb,var(--accent1) 9%,transparent) 0,transparent 40%),
+  radial-gradient(circle at 88% 70%,color-mix(in srgb,var(--accent2) 8%,transparent) 0,transparent 45%) !important}
+h1,h2,h3{font-family:var(--titre);color:var(--accent1);line-height:1.2}
+a{color:var(--accent1)}
+:focus-visible{outline:3px solid var(--or) !important;outline-offset:2px}
+main{max-width:1500px;margin:0 auto;padding:0 16px 40px;box-sizing:border-box}
+img{max-width:100%}
+
+/* ---- Menu social + barre d'outils (centrage imposé) ---- */
+html body nav.social-menu{display:block !important;width:100% !important;max-width:none !important;position:relative !important;float:none !important;margin:0 !important;padding:0 !important;
+  background:var(--fond-carte) !important;border:0 !important;border-bottom:1px solid var(--bordure) !important;border-radius:0 !important;box-shadow:none !important;
+  backdrop-filter:none !important;animation:none !important;overflow:visible !important;box-sizing:border-box}
+html body nav.social-menu::before{display:none !important}
+html body nav.social-menu a svg{fill:currentColor;width:16px;height:16px;vertical-align:-2px;margin-right:4px}
+html body nav.social-menu a .ripple{display:none !important}
+/* Menu distant (menu.js) : rangée centrée sous la barre, couleurs du thème */
+html body nav.menu{position:static !important;width:auto !important;margin:.5rem auto 0 !important;background:transparent !important;box-shadow:none !important;font-family:"Segoe UI",Arial,sans-serif !important}
+html body nav.menu ul{display:flex !important;flex-wrap:wrap !important;justify-content:center !important;gap:.35rem;margin:0 auto !important;padding:0 1rem !important;list-style:none}
+html body nav.menu ul li{margin:0 !important}
+html body nav.menu ul li a{display:block;padding:.3rem .75rem !important;font-size:14px !important;border-radius:999px !important;color:var(--texte) !important;background:var(--fond-carte) !important;border:1px solid var(--bordure) !important;text-decoration:none !important}
+html body nav.menu ul li a.active,html body nav.menu ul li a:hover{color:var(--fond) !important;background:var(--accent1) !important;border-color:var(--accent1) !important}
+html body nav.social-menu ul,html body header.toolbar{display:flex !important;justify-content:center !important;align-items:center;flex-wrap:nowrap;gap:.6rem;
+  margin:0 auto !important;padding:.5rem 1rem;list-style:none;float:none !important;position:relative;left:auto;right:auto;box-sizing:border-box;width:auto !important;transform:none !important}
+html body nav.social-menu li{margin:0 !important;padding:0 !important;float:none !important;list-style:none !important;background:none !important}
+html body nav.social-menu a{display:inline-block !important;padding:.25rem .8rem !important;border-radius:999px !important;font:600 15px/1.4 "Segoe UI",Arial,sans-serif !important;
+  color:var(--texte) !important;background:var(--fond) !important;border:1px solid var(--accent1) !important;text-decoration:none !important;text-shadow:none !important}
+html body nav.social-menu a:hover{color:var(--fond) !important;background:var(--accent1) !important}
+html body header.toolbar{margin-top:.6rem !important;width:max-content !important;max-width:calc(100vw - 16px);padding:.45rem .6rem;border-radius:16px;
+  background:var(--fond-carte) !important;border:1px solid var(--bordure);box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:50}
+html body header.toolbar > button,html body header.toolbar > a{font:600 17px/1.2 "Segoe UI",Arial,sans-serif !important;padding:.6rem 1.1rem !important;border-radius:12px !important;
+  color:var(--texte) !important;background:var(--fond) !important;border:2px solid var(--accent1) !important;text-decoration:none !important;cursor:pointer;white-space:nowrap;margin:0 !important;
+  transition:transform .15s,box-shadow .15s;text-shadow:none !important}
+html body header.toolbar > button:hover,html body header.toolbar > a:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.25)}
+html body header.toolbar > #btn-musique{background:linear-gradient(100deg,#f6c3cf,#f3d9a0 60%,#f0cd72) !important;color:#2a1410 !important;border-color:#8a4a2a !important}
+/* Bouton vidéos enchaînées : dégradé multicolore animé, texte sombre verrouillé (contraste ≥ 4.5 sur chaque teinte) */
+html body header.toolbar > #btn-videos{background:linear-gradient(90deg,#ffb3c7,#ffd98a,#b9f0c2,#a8dcff,#d6c2ff,#ffb3c7) !important;background-size:300% 100% !important;
+  color:#1f1020 !important;border-color:#6a2a5a !important;animation:arcenciel 4s linear infinite,lueur 2s ease-in-out infinite alternate}
+@keyframes arcenciel{to{background-position:300% 0}}
+@keyframes lueur{from{box-shadow:0 0 4px rgba(255,120,180,.5)}to{box-shadow:0 0 14px rgba(120,190,255,.9)}}
+.lecteur video{width:100%;max-height:62vh;background:#000;border-radius:10px;display:block}
+@media (max-width:600px){html body nav.social-menu ul,html body header.toolbar{flex-wrap:wrap !important}html body header.toolbar{width:auto !important;margin-left:8px !important;margin-right:8px !important}}
+#msg-popup{display:block;text-align:center;margin:.5rem auto;max-width:520px;padding:.5rem 1rem;border-radius:10px;background:#5a1010 !important;color:#fff !important;font:600 15px "Segoe UI",sans-serif}
+
+/* ---- Panneau thèmes ---- */
+html body #panneau-themes{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:880px;max-width:calc(100vw - 32px);box-sizing:border-box;
+  background:var(--fond-carte) !important;color:var(--texte) !important;border:1px solid var(--bordure);border-radius:18px;padding:1rem;box-shadow:0 14px 40px rgba(0,0,0,.35);
+  z-index:100;animation:apparait .2s ease-out;max-height:75vh;overflow:auto}
+#panneau-themes[hidden]{display:none !important}
+#panneau-themes h2{margin:0 0 .8rem;text-align:center;font:700 19px "Segoe UI",sans-serif;color:var(--texte)}
+.grille-themes{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+@media (max-width:600px){.grille-themes{grid-template-columns:repeat(2,1fr)}}
+html body .grille-themes button{display:flex;align-items:center;gap:.5rem;padding:.65rem .7rem;border-radius:12px;background:var(--fond) !important;color:var(--texte) !important;
+  border:2px solid var(--bordure) !important;font:600 15px/1.25 "Segoe UI",sans-serif !important;text-align:left;cursor:pointer;transition:transform .15s}
+html body .grille-themes button:hover{transform:scale(1.03)}
+html body .grille-themes button[aria-pressed="true"]{border:4px solid var(--or) !important;box-shadow:0 0 0 2px var(--texte)}
+.pastilles{display:flex;flex:none}
+.pastilles i{width:18px;height:18px;border-radius:50%;border:1px solid var(--texte);margin-right:-5px}
+.pastilles i:nth-child(1){background:var(--fond)}.pastilles i:nth-child(2){background:var(--accent1)}.pastilles i:nth-child(3){background:var(--accent2);margin-right:4px}
+
+/* ---- En-têtes de page ---- */
+.entete{text-align:center;padding:2.2rem 1rem 1.2rem;position:relative;overflow:hidden}
+.entete h1{font-size:clamp(2rem,5vw,3.6rem);margin:.2rem 0;letter-spacing:.02em;text-shadow:0 2px 0 color-mix(in srgb,var(--fond) 60%,transparent)}
+.entete .sous{font-size:1.1rem;margin:0;color:var(--texte)}
+.laser{height:3px;max-width:520px;margin:.8rem auto 0;border-radius:3px;background:linear-gradient(90deg,transparent,#e0203c,var(--accent1),transparent);
+  background-size:200% 100%;animation:balaye 4s linear infinite}
+.presentation{max-width:780px;margin:0 auto 1.6rem;padding:1rem 1.4rem;border-radius:14px;background:var(--fond-carte);color:var(--texte);border:1px solid var(--bordure)}
+
+/* ---- Pellicule (filmstrip) ---- */
+.pellicule-titre{text-align:center;font-family:var(--titre);color:var(--accent1);margin:1.6rem 0 .6rem;font-size:1.8rem}
+.pellicule{display:flex;gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem 1rem 1.2rem;scrollbar-color:var(--accent1) var(--fond-carte);scrollbar-width:auto}
+.pellicule::-webkit-scrollbar{height:12px}.pellicule::-webkit-scrollbar-track{background:var(--fond-carte);border-radius:6px}
+.pellicule::-webkit-scrollbar-thumb{background:var(--accent1);border-radius:6px}
+.carte-film{flex:none;width:260px;scroll-snap-align:center;text-decoration:none;transform:rotate(var(--r,0deg));transition:transform .2s}
+.carte-film:hover,.carte-film:focus-visible{transform:rotate(0) scale(1.05)}
+.carte-film .vignette{display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:5px solid #1a120c;box-shadow:0 8px 18px rgba(0,0,0,.45);background:#1a120c}
+.carte-film img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.carte-film .nom{display:block;text-align:center;margin-top:.4rem;font:600 14px "Segoe UI",sans-serif;color:var(--texte);background:var(--fond-carte);border-radius:8px;padding:.15rem .4rem}
+
+/* ---- Pellicule défilante automatique (bas de page) ---- */
+.pied-pellicule{margin-top:2rem;padding:1rem 0 1.4rem;background:var(--fond-carte);border-top:2px solid var(--accent1);overflow:hidden}
+.pied-pellicule h2{text-align:center;margin:.2rem 0 .8rem;font-size:1.6rem}
+.defile{display:flex;width:max-content;gap:1.2rem;padding:.6rem 0;animation:defile 140s linear infinite}
+.pied-pellicule:hover .defile,.pied-pellicule:focus-within .defile{animation-play-state:paused}
+.pied-pellicule .carte-film{width:200px}
+.pied-pellicule .carte-film .nom{background:var(--fond)}
+.pied-note{text-align:center;font:14px "Segoe UI",sans-serif;color:var(--texte);margin:.6rem 0 0}
+
+/* ---- Grille dossiers (accueil) ---- */
+.grille-dossiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.6rem;max-width:1100px;margin:0 auto}
+.case-dossier{position:relative;display:block;border-radius:18px;overflow:hidden;min-height:300px;text-decoration:none;border:4px solid #1a120c;box-shadow:0 10px 26px rgba(0,0,0,.35);
+  transform:rotate(var(--r,0deg));transition:transform .25s}
+.case-dossier:nth-child(odd){grid-row:span 1}.case-dossier.large{grid-column:span 2}
+@media (max-width:700px){.case-dossier.large{grid-column:auto}}
+.case-dossier:hover,.case-dossier:focus-visible{transform:rotate(0) scale(1.03)}
+.case-dossier .mosaique{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:minmax(0,1fr);gap:2px;background:#1a120c}
+.case-dossier .mosaique img{width:100%;height:100%;object-fit:cover}
+.case-dossier .degrade{position:absolute;inset:0;background:linear-gradient(135deg,#7a1c2a,#d99a2b 60%,#3a2a1a)}
+.case-dossier .legende{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;background:rgba(12,8,6,.82) !important;color:#fff7ea !important;text-shadow:0 1px 3px #000}
+.case-dossier .legende strong{display:block;font:700 1.5rem var(--titre);color:#ffd88a !important}
+.case-dossier .legende span{font:600 15px "Segoe UI",sans-serif;color:#fff7ea !important}
+
+/* ---- Pagination ---- */
+.pagination{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin:1.2rem auto}
+.pagination a,.pagination span{min-width:2.4rem;text-align:center;padding:.4rem .7rem;border-radius:10px;font:600 15px "Segoe UI",sans-serif;text-decoration:none;
+  background:var(--fond-carte);color:var(--texte);border:2px solid var(--accent1)}
+.pagination span[aria-current]{background:var(--accent1);color:var(--fond);border-color:var(--accent1)}
+.pagination span.inactif{opacity:1;color:var(--texte);border-style:dashed}
+
+/* ---- Grilles médias : mises en page variées ---- */
+.medias{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.2rem}
+.media{background:var(--fond-carte);color:var(--texte);border:1px solid var(--bordure);border-radius:14px;padding:.6rem;box-shadow:0 4px 14px rgba(0,0,0,.15);scroll-margin-top:20px;
+  transition:transform .2s;break-inside:avoid;margin:0 0 1.2rem}
+.media:hover{transform:translateY(-3px)}
+.media:target{outline:4px solid var(--or)}
+.media video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px;display:block;object-fit:contain}
+.media audio{width:100%}
+.media .infos{font:14px/1.4 "Segoe UI",sans-serif;margin-top:.45rem;color:var(--texte)}
+.media .infos b{display:block;font-size:14.5px;word-break:break-word}
+.media .agrandir{margin-top:.4rem;width:100%;padding:.35rem;border-radius:8px;font:600 14px "Segoe UI",sans-serif;cursor:pointer;background:var(--fond);color:var(--texte);border:2px solid var(--accent1)}
+/* variantes */
+.mise-masonry{display:block;columns:5 220px;column-gap:1.2rem}
+.mise-masonry .media:nth-child(3n) video{aspect-ratio:9/13}
+.mise-decalee .media:nth-child(even){transform:translateY(40px)}
+.mise-decalee{padding-bottom:40px}
+.mise-mosaique{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));grid-auto-flow:dense}
+.mise-mosaique .media:nth-child(7n+1){grid-column:span 2}
+.mise-mosaique .media:nth-child(7n+1) video{aspect-ratio:auto;height:min(720px,90vh)}
+.mise-tuilee{gap:4px}.mise-tuilee .media{border-radius:0;margin:0;padding:.4rem}
+.mise-film{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1.2rem;padding-bottom:1rem;scrollbar-color:var(--accent1) var(--fond-carte)}
+.mise-film .media{flex:0 0 250px;scroll-snap-align:start;transform:rotate(var(--r,0deg))}
+.mise-film .media:hover{transform:rotate(0) scale(1.02)}
+@media (max-width:600px){.mise-mosaique .media:nth-child(7n+1){grid-column:auto}.mise-decalee .media:nth-child(even){transform:none}}
+.liste-audio{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:1rem}
+.liste-audio .media{display:grid;grid-template-columns:72px 1fr;gap:1rem;align-items:center;margin:0}
+.disque{width:72px;height:72px;border-radius:50%;background:radial-gradient(circle,var(--accent1) 0 14%,#111 15% 30%,#2a2a2a 31% 33%,#111 34% 100%);box-shadow:0 0 0 3px var(--bordure)}
+.media.joue .disque{animation:tourne 3s linear infinite}
+
+/* ---- Lightbox ---- */
+#lightbox{position:fixed;inset:0;z-index:1000;background:rgba(8,6,5,.92) !important;color:#fff !important;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:apparait .2s}
+#lightbox[hidden]{display:none}
+#lightbox .lb-media{max-width:92vw;max-height:78vh;border-radius:8px;background:#000}
+#lightbox .lb-legende{margin-top:.7rem;font:600 15px "Segoe UI",sans-serif;color:#fff !important;text-align:center;text-shadow:0 1px 2px #000}
+#lightbox button{position:absolute;background:rgba(30,22,18,.9) !important;color:#fff !important;border:2px solid #d99a2b !important;border-radius:50%;width:52px;height:52px;font:700 26px/1 "Segoe UI",sans-serif;cursor:pointer}
+#lightbox .lb-fermer{top:16px;right:16px}#lightbox .lb-prec{left:16px;top:50%}#lightbox .lb-suiv{right:16px;top:50%}
+
+/* ---- Curseur animé (anneau laser + traînée d'étincelles) ---- */
+@media (pointer:fine){html.curseur-actif,html.curseur-actif *{cursor:none !important}}
+#curseur-anneau{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;pointer-events:none;z-index:2147483646;transition:width .15s,height .15s,margin .15s}
+#curseur-anneau::before{content:"";position:absolute;inset:0;border-radius:50%;border:2.5px dashed #ff2a55;box-shadow:0 0 10px #ff2a55,inset 0 0 8px rgba(255,42,85,.6),0 0 0 1px rgba(0,0,0,.35);
+  animation:tourne 2.4s linear infinite}
+#curseur-anneau::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:#ff2a55;box-shadow:0 0 8px 2px #ff2a55,0 0 0 1px #000}
+#curseur-anneau.survol{width:62px;height:62px;margin:-31px 0 0 -31px}
+#curseur-anneau.survol::before{border-color:#ffb02a;box-shadow:0 0 14px #ffb02a,0 0 0 1px rgba(0,0,0,.35);animation-duration:1s}
+#curseur-anneau.clic::before{animation:tourne .5s linear infinite,pulse .3s ease-out}
+#curseur-trainee{position:fixed;inset:0;pointer-events:none;z-index:2147483645}
+
+/* ---- Lecteur musique ---- */
+.lecteur{max-width:400px;margin:0 auto;padding:1rem;box-sizing:border-box}
+.lecteur h1{text-align:center;font-size:1.6rem;margin:.4rem 0}
+.lecteur .piste{text-align:center;font:600 16px "Segoe UI",sans-serif;min-height:2.6em;color:var(--texte)}
+.lecteur .commandes{display:flex;justify-content:center;gap:.5rem;margin:.8rem 0}
+html body .lecteur button{font:600 18px "Segoe UI",sans-serif;padding:.5rem .75rem;border-radius:10px;background:var(--fond-carte) !important;color:var(--texte) !important;border:2px solid var(--accent1) !important;cursor:pointer}
+html body .lecteur button[aria-pressed="true"]{background:var(--accent1) !important;color:var(--fond) !important}
+.lecteur input[type=range]{width:100%;accent-color:var(--accent1)}
+.lecteur .temps{display:flex;justify-content:space-between;font:14px "Segoe UI",sans-serif}
+.lecteur ol{padding:0;list-style:none;max-height:260px;overflow:auto;border:1px solid var(--bordure);border-radius:10px;background:var(--fond-carte)}
+html body .lecteur ol button{display:block;width:100%;text-align:left;border:0 !important;border-radius:0;font-size:15px;background:transparent !important}
+html body .lecteur ol button.actif{background:var(--accent1) !important;color:var(--fond) !important}
+
+@keyframes apparait{from{opacity:0}to{opacity:1}}
+@keyframes balaye{to{background-position:-200% 0}}
+@keyframes defile{to{transform:translateX(-50%)}}
+@keyframes tourne{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(.7)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}
+  .pied-pellicule{overflow-x:auto}}

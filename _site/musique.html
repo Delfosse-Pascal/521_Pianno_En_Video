@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>♫ Lecteur — Piano en vidéo</title>
+<meta name="description" content="Lecteur de musique">
+<script>(function(){var h=document.documentElement,d=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"sombre":"clair",t=null,p=null;try{t=localStorage.getItem("theme");p=localStorage.getItem("police");}catch(x){}h.setAttribute("data-theme",t||d);var P={"Georgia":"Georgia,serif","Segoe UI":"\"Segoe UI\",Arial,sans-serif","Cambria":"Cambria,Georgia,serif","Palatino":"\"Palatino Linotype\",Palatino,serif","Trebuchet":"\"Trebuchet MS\",sans-serif","Garamond":"Garamond,Georgia,serif","Verdana":"Verdana,sans-serif","Consolas":"Consolas,monospace"};if(P[p])h.style.setProperty("--police",P[p]);})();</script>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot -->
+<link rel="stylesheet" href="../_site/site.css">
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+</head>
+<body>
+<main class="lecteur">
+<h1>♫ Lecteur</h1>
+<p class="piste" id="piste" aria-live="polite">Choisissez dans la liste ou appuyez sur ▶ : tout s’enchaîne ensuite</p>
+<audio id="audio" preload="metadata"></audio>
+<input type="range" id="progres" min="0" max="1000" value="0" aria-label="Progression">
+<div class="temps"><span id="t-cur">0:00</span><span id="t-tot">0:00</span></div>
+<div class="commandes">
+<button type="button" id="b-prec" aria-label="Précédent">⏮</button><button type="button" id="b-lire" aria-label="Lecture">▶</button><button type="button" id="b-suiv" aria-label="Suivant">⏭</button>
+<button type="button" id="b-alea" aria-pressed="false" aria-label="Aléatoire">🔀</button><button type="button" id="b-rep" aria-pressed="false" aria-label="Répéter la liste">🔁</button>
+</div>
+<label>Volume <input type="range" id="volume" min="0" max="1" step="0.05" value="1"></label>
+<ol id="liste"></ol>
+</main>
+<script>window.PLAYLIST = [{"t": "Musique (5)", "s": "../musique/Musique%20%285%29.mp3", "o": 287, "z": "4:47"}, {"t": "Musique (7)", "s": "../musique/Musique%20%287%29.mp3", "o": 268, "z": "4:28"}, {"t": "Musique (8)", "s": "../musique/Musique%20%288%29.mp3", "o": 261, "z": "4:21"}, {"t": "Musique (6)", "s": "../musique/Musique%20%286%29.mp3", "o": 240, "z": "4:00"}, {"t": "Musique (2)", "s": "../musique/Musique%20%282%29.mp3", "o": 239, "z": "3:59"}, {"t": "Musique (9)", "s": "../musique/Musique%20%289%29.mp3", "o": 205, "z": "3:25"}, {"t": "Musique (3)", "s": "../musique/Musique%20%283%29.mp3", "o": 192, "z": "3:12"}, {"t": "Musique (1)", "s": "../musique/Musique%20%281%29.mp3", "o": 180, "z": "3:00"}, {"t": "Musique (4)", "s": "../musique/Musique%20%284%29.mp3", "o": 149, "z": "2:29"}];</script>
+<script src="lecteur.js" defer></script>
+</body>
+</html>
